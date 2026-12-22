@@ -819,14 +819,14 @@
       "scheduled_local_time": "2026-12-22T09:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "🎨 Onaltılıq rəng kodları necə işləyir?\n\nRəqəmsal rənglərin kodla necə ifadə olunduğunu qısa və aydın şəkildə öyrənin.\n\nDərsim.edu ilə informatikanı anlayaraq öyrən!\n\n#DərsimEdu #İnformatika #RəngKodları #HexKod #Təhsil #Reels",
-      "status": "reserved",
-      "request_id": null,
-      "job_id": null,
+      "status": "queued",
+      "request_id": "836fe40a61f74be98a25f3d0a1b49720",
+      "job_id": "5112b1d3d8584dc8b7d4f585ed80a3eb",
       "public_post_id": null,
       "public_url": null,
       "error": null,
       "reserved_at": "2026-12-22T08:12:00+04:00",
-      "updated_at": "2026-12-22T08:12:00+04:00"
+      "updated_at": "2026-12-22T08:14:00+04:00"
     },
     {
       "path": "dersim-edu-videos/reel04_onaltilik_rang.mp4",
@@ -836,14 +836,14 @@
       "scheduled_local_time": "2026-12-22T09:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "Onaltılıq rəng kodları necə işləyir? | İnformatika #Shorts",
-      "status": "reserved",
-      "request_id": null,
-      "job_id": null,
+      "status": "queued",
+      "request_id": "836fe40a61f74be98a25f3d0a1b49720",
+      "job_id": "5112b1d3d8584dc8b7d4f585ed80a3eb",
       "public_post_id": null,
       "public_url": null,
       "error": null,
       "reserved_at": "2026-12-22T08:12:00+04:00",
-      "updated_at": "2026-12-22T08:12:00+04:00"
+      "updated_at": "2026-12-22T08:14:00+04:00"
     },
     {
       "path": "dersim-edu-videos/reel05_8_bit_qiymet.mp4",
