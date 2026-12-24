@@ -1220,10 +1220,14 @@
       "scheduled_local_time": "2026-12-24T09:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "Rekursiya ilə faktorial necə hesablanır?",
-      "status": "reserved",
-      "request_id": null,
-      "job_id": null,
-      "reserved_at": "2026-12-24T08:04:00+04:00"
+      "status": "scheduled",
+      "request_id": "e895e346181b44659ad0e543b1fdaa8d",
+      "job_id": "bd4826058fa14d39890af371ed8ce9d8",
+      "reserved_at": "2026-12-24T08:04:00+04:00",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-24T04:05:43.333Z",
+      "scheduled_utc": "2026-12-24T05:30:00.000Z"
     },
     {
       "path": "dersim-edu-videos/reel15_nand_universal.mp4",
@@ -1232,10 +1236,14 @@
       "scheduled_local_time": "2026-12-24T12:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "NAND niyə universal məntiq qapısıdır?",
-      "status": "reserved",
-      "request_id": null,
-      "job_id": null,
-      "reserved_at": "2026-12-24T08:04:00+04:00"
+      "status": "scheduled",
+      "request_id": "7ab889775674455fb8983fe9abdace9f",
+      "job_id": "000ac125d29b4f7c9f21e3c967c5a262",
+      "reserved_at": "2026-12-24T08:04:00+04:00",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-24T04:05:43.333Z",
+      "scheduled_utc": "2026-12-24T08:30:00.000Z"
     },
     {
       "path": "dersim-edu-videos/reel18_excel_mutleq.mp4",
@@ -1244,10 +1252,14 @@
       "scheduled_local_time": "2026-12-24T15:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "Excel-də nisbi və mütləq istinadın fərqi nədir?",
-      "status": "reserved",
-      "request_id": null,
-      "job_id": null,
-      "reserved_at": "2026-12-24T08:04:00+04:00"
+      "status": "scheduled",
+      "request_id": "dbe7b13c19b24413b3e93a024a58b4ca",
+      "job_id": "ce3913015b3147a6aa4489755969ede0",
+      "reserved_at": "2026-12-24T08:04:00+04:00",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-24T04:05:43.333Z",
+      "scheduled_utc": "2026-12-24T11:30:00.000Z"
     },
     {
       "path": "dersim-edu-videos/reel20_verilenler_bazasi_id.mp4",
@@ -1256,10 +1268,14 @@
       "scheduled_local_time": "2026-12-24T18:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "Verilənlər bazasında ID sütunu nə üçündür?",
-      "status": "reserved",
-      "request_id": null,
-      "job_id": null,
-      "reserved_at": "2026-12-24T08:04:00+04:00"
+      "status": "scheduled",
+      "request_id": "fad140326eae494eb8eb75858e9b27e8",
+      "job_id": "c8efbf20a8634c0db98c32ff9d9906ab",
+      "reserved_at": "2026-12-24T08:04:00+04:00",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-24T04:05:43.333Z",
+      "scheduled_utc": "2026-12-24T14:30:00.000Z"
     },
     {
       "path": "dersim-edu-videos/reel21_where_having.mp4",
@@ -1268,10 +1284,14 @@
       "scheduled_local_time": "2026-12-24T21:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "SQL-də WHERE və HAVING nə ilə fərqlənir?",
-      "status": "reserved",
-      "request_id": null,
-      "job_id": null,
-      "reserved_at": "2026-12-24T08:04:00+04:00"
+      "status": "scheduled",
+      "request_id": "a1b9863749744c01a695a3f6f2007cb6",
+      "job_id": "22e8f5cbfdfe461b9e69c2424c8ddd9f",
+      "reserved_at": "2026-12-24T08:04:00+04:00",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-24T04:05:43.333Z",
+      "scheduled_utc": "2026-12-24T17:30:00.000Z"
     }
   ]
 }
