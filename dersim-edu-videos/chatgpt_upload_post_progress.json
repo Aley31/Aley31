@@ -1220,14 +1220,17 @@
       "scheduled_local_time": "2026-12-24T09:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "Rekursiya ilə faktorial necə hesablanır?",
-      "status": "scheduled",
+      "status": "completed",
       "request_id": "e895e346181b44659ad0e543b1fdaa8d",
       "job_id": "bd4826058fa14d39890af371ed8ce9d8",
       "reserved_at": "2026-12-24T08:04:00+04:00",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-24T04:05:43.333Z",
-      "scheduled_utc": "2026-12-24T05:30:00.000Z"
+      "updated_at": "2026-12-25T04:01:52.405Z",
+      "scheduled_utc": "2026-12-24T05:30:00.000Z",
+      "public_post_id": "18118533644173785",
+      "public_url": "https://www.instagram.com/reel/DhUdIz2K1l1/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel15_nand_universal.mp4",
@@ -1236,14 +1239,17 @@
       "scheduled_local_time": "2026-12-24T12:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "NAND niyə universal məntiq qapısıdır?",
-      "status": "scheduled",
+      "status": "completed",
       "request_id": "7ab889775674455fb8983fe9abdace9f",
       "job_id": "000ac125d29b4f7c9f21e3c967c5a262",
       "reserved_at": "2026-12-24T08:04:00+04:00",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-24T04:05:43.333Z",
-      "scheduled_utc": "2026-12-24T08:30:00.000Z"
+      "updated_at": "2026-12-25T04:01:52.405Z",
+      "scheduled_utc": "2026-12-24T08:30:00.000Z",
+      "public_post_id": "18493510492114918",
+      "public_url": "https://www.instagram.com/reel/DhUxvrNNhmz/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel18_excel_mutleq.mp4",
@@ -1252,14 +1258,17 @@
       "scheduled_local_time": "2026-12-24T15:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "Excel-də nisbi və mütləq istinadın fərqi nədir?",
-      "status": "scheduled",
+      "status": "completed",
       "request_id": "dbe7b13c19b24413b3e93a024a58b4ca",
       "job_id": "ce3913015b3147a6aa4489755969ede0",
       "reserved_at": "2026-12-24T08:04:00+04:00",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-24T04:05:43.333Z",
-      "scheduled_utc": "2026-12-24T11:30:00.000Z"
+      "updated_at": "2026-12-25T04:01:52.405Z",
+      "scheduled_utc": "2026-12-24T11:30:00.000Z",
+      "public_post_id": "17913189900332468",
+      "public_url": "https://www.instagram.com/reel/DhVGW2QBbil/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel20_verilenler_bazasi_id.mp4",
@@ -1268,14 +1277,17 @@
       "scheduled_local_time": "2026-12-24T18:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "Verilənlər bazasında ID sütunu nə üçündür?",
-      "status": "scheduled",
+      "status": "completed",
       "request_id": "fad140326eae494eb8eb75858e9b27e8",
       "job_id": "c8efbf20a8634c0db98c32ff9d9906ab",
       "reserved_at": "2026-12-24T08:04:00+04:00",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-24T04:05:43.333Z",
-      "scheduled_utc": "2026-12-24T14:30:00.000Z"
+      "updated_at": "2026-12-25T04:01:52.405Z",
+      "scheduled_utc": "2026-12-24T14:30:00.000Z",
+      "public_post_id": "17985865401136763",
+      "public_url": "https://www.instagram.com/reel/DhVa9arNQnB/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel21_where_having.mp4",
@@ -1284,14 +1296,67 @@
       "scheduled_local_time": "2026-12-24T21:30:00+04:00",
       "timezone": "Asia/Baku",
       "title": "SQL-də WHERE və HAVING nə ilə fərqlənir?",
-      "status": "scheduled",
+      "status": "completed",
       "request_id": "a1b9863749744c01a695a3f6f2007cb6",
       "job_id": "22e8f5cbfdfe461b9e69c2424c8ddd9f",
       "reserved_at": "2026-12-24T08:04:00+04:00",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-24T04:05:43.333Z",
-      "scheduled_utc": "2026-12-24T17:30:00.000Z"
+      "updated_at": "2026-12-25T04:01:52.405Z",
+      "scheduled_utc": "2026-12-24T17:30:00.000Z",
+      "public_post_id": "18351495352286025",
+      "public_url": "https://www.instagram.com/reel/DhVvjcouNra/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/reel19_cekili_orta.mp4",
+      "blob_sha": "e7c618ac126e353450b233cc12c4978b5b4b0ebb",
+      "platform": "instagram",
+      "title": "Çəkili orta necə hesablanır?",
+      "scheduled_local_time": "2026-12-25T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-25T04:01:52.418Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel22_dns_ip.mp4",
+      "blob_sha": "995c329376dfdf684da76024d65c3b5fc23b2d23",
+      "platform": "instagram",
+      "title": "DNS nədir? Brauzer domeni necə tapır?",
+      "scheduled_local_time": "2026-12-25T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-25T04:01:52.418Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel23_video_paketler.mp4",
+      "blob_sha": "3e3b2c8eb5760ad2d5929663c0eb4fb56a5ebff3",
+      "platform": "instagram",
+      "title": "İnternetdə video məlumatı paketlərə necə bölünür?",
+      "scheduled_local_time": "2026-12-25T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-25T04:01:52.418Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel24_ram_ssd.mp4",
+      "blob_sha": "217c62744377e859e976b8a3e3b88cfa837b7877",
+      "platform": "instagram",
+      "title": "RAM və SSD arasında fərq nədir?",
+      "scheduled_local_time": "2026-12-25T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-25T04:01:52.418Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel25_qr_kod.mp4",
+      "blob_sha": "8cb87205670f02b55f9d30ba3d9ef1083b9a40ba",
+      "platform": "instagram",
+      "title": "QR kodun bir hissəsi örtüləndə necə oxunur?",
+      "scheduled_local_time": "2026-12-25T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-25T04:01:52.418Z"
     }
   ]
 }
