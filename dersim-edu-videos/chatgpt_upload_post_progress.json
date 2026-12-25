@@ -1315,8 +1315,13 @@
       "title": "Çəkili orta necə hesablanır?",
       "scheduled_local_time": "2026-12-25T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-25T04:01:52.418Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-25T04:01:52.418Z",
+      "job_id": "974d27ae89cd49beb937636d389f3247",
+      "request_id": "efcb23f5c2ef4b798cb1b1df5edee124",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-25T04:02:38.628Z"
     },
     {
       "path": "dersim-edu-videos/reel22_dns_ip.mp4",
@@ -1325,8 +1330,13 @@
       "title": "DNS nədir? Brauzer domeni necə tapır?",
       "scheduled_local_time": "2026-12-25T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-25T04:01:52.418Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-25T04:01:52.418Z",
+      "job_id": "f9aa939a6d244f13bb0d1e425de0c29b",
+      "request_id": "2e674ec59620451396fd54bce775ca58",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-25T04:02:38.628Z"
     },
     {
       "path": "dersim-edu-videos/reel23_video_paketler.mp4",
@@ -1335,8 +1345,13 @@
       "title": "İnternetdə video məlumatı paketlərə necə bölünür?",
       "scheduled_local_time": "2026-12-25T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-25T04:01:52.418Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-25T04:01:52.418Z",
+      "job_id": "8c6b6083b8e2427bba9f47bd2393287c",
+      "request_id": "bf39c39139cb4c4e903ac18754cdcc48",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-25T04:02:38.628Z"
     },
     {
       "path": "dersim-edu-videos/reel24_ram_ssd.mp4",
@@ -1345,8 +1360,13 @@
       "title": "RAM və SSD arasında fərq nədir?",
       "scheduled_local_time": "2026-12-25T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-25T04:01:52.418Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-25T04:01:52.418Z",
+      "job_id": "441bdb8fc50b44479ec1f02b5f4934d9",
+      "request_id": "89c162a6ac644a8182710abef3090927",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-25T04:02:38.628Z"
     },
     {
       "path": "dersim-edu-videos/reel25_qr_kod.mp4",
@@ -1355,8 +1375,13 @@
       "title": "QR kodun bir hissəsi örtüləndə necə oxunur?",
       "scheduled_local_time": "2026-12-25T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-25T04:01:52.418Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-25T04:01:52.418Z",
+      "job_id": "bbb66d0abac74a23b60a518f0c89c292",
+      "request_id": "148039e8fb2e43d8a620bf867aece381",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-25T04:02:38.628Z"
     }
   ]
 }
