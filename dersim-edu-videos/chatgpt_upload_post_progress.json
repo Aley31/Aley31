@@ -1315,13 +1315,16 @@
       "title": "Çəkili orta necə hesablanır?",
       "scheduled_local_time": "2026-12-25T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-25T04:01:52.418Z",
       "job_id": "974d27ae89cd49beb937636d389f3247",
       "request_id": "efcb23f5c2ef4b798cb1b1df5edee124",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-25T04:02:38.628Z"
+      "updated_at": "2026-12-26T03:57:10.832Z",
+      "public_post_id": "18495732625119819",
+      "public_url": "https://www.instagram.com/reel/DhXB8K6MZZX/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel22_dns_ip.mp4",
@@ -1330,13 +1333,16 @@
       "title": "DNS nədir? Brauzer domeni necə tapır?",
       "scheduled_local_time": "2026-12-25T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-25T04:01:52.418Z",
       "job_id": "f9aa939a6d244f13bb0d1e425de0c29b",
       "request_id": "2e674ec59620451396fd54bce775ca58",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-25T04:02:38.628Z"
+      "updated_at": "2026-12-26T03:57:10.832Z",
+      "public_post_id": "18136717444947225",
+      "public_url": "https://www.instagram.com/reel/DhXWiO3Rg_n/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel23_video_paketler.mp4",
@@ -1345,13 +1351,16 @@
       "title": "İnternetdə video məlumatı paketlərə necə bölünür?",
       "scheduled_local_time": "2026-12-25T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-25T04:01:52.418Z",
       "job_id": "8c6b6083b8e2427bba9f47bd2393287c",
       "request_id": "bf39c39139cb4c4e903ac18754cdcc48",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-25T04:02:38.628Z"
+      "updated_at": "2026-12-26T03:57:10.832Z",
+      "public_post_id": "18115731851245014",
+      "public_url": "https://www.instagram.com/reel/DhXrNMBhAdI/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel24_ram_ssd.mp4",
@@ -1360,13 +1369,16 @@
       "title": "RAM və SSD arasında fərq nədir?",
       "scheduled_local_time": "2026-12-25T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-25T04:01:52.418Z",
       "job_id": "441bdb8fc50b44479ec1f02b5f4934d9",
       "request_id": "89c162a6ac644a8182710abef3090927",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-25T04:02:38.628Z"
+      "updated_at": "2026-12-26T03:57:10.832Z",
+      "public_post_id": "18171517510441573",
+      "public_url": "https://www.instagram.com/reel/DhX_vBDKF1u/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel25_qr_kod.mp4",
@@ -1375,13 +1387,66 @@
       "title": "QR kodun bir hissəsi örtüləndə necə oxunur?",
       "scheduled_local_time": "2026-12-25T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-25T04:01:52.418Z",
       "job_id": "bbb66d0abac74a23b60a518f0c89c292",
       "request_id": "148039e8fb2e43d8a620bf867aece381",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-25T04:02:38.628Z"
+      "updated_at": "2026-12-26T03:57:10.832Z",
+      "public_post_id": "18107692451402842",
+      "public_url": "https://www.instagram.com/reel/DhYUWGUO9YS/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/reel02_ikilik_101101.mp4",
+      "blob_sha": "042aac5b5ee761ab86b54fdaf2428b190d4ebfcf",
+      "platform": "instagram",
+      "title": "İkilik 101101 onluq sistemdə hansı ədəddir?",
+      "scheduled_local_time": "2026-12-26T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-26T03:57:10.843Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel03_ikilik_toplama.mp4",
+      "blob_sha": "91f552fff5647d62681dd57a1dcf872eb6265e30",
+      "platform": "instagram",
+      "title": "İkilik sistemdə 1111 + 1 necə toplanır?",
+      "scheduled_local_time": "2026-12-26T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-26T03:57:10.843Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel16_goy_niye_mavidir.mp4",
+      "blob_sha": "af8050d7817f2a887fcdf7378ec1f13528118835",
+      "platform": "instagram",
+      "title": "Göy üzü niyə mavi görünür?",
+      "scheduled_local_time": "2026-12-26T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-26T03:57:10.843Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel16_menfi_ededler.mp4",
+      "blob_sha": "fe5e88ccf740fdedd0f2c9900e6f8b986e1133d0",
+      "platform": "instagram",
+      "title": "Kompüter mənfi ədədləri necə saxlayır?",
+      "scheduled_local_time": "2026-12-26T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-26T03:57:10.843Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel17_0_1_0_2.mp4",
+      "blob_sha": "88b413f7b0281639aa1aadd9fc63d8a52aa39381",
+      "platform": "instagram",
+      "title": "Kompüterdə 0,1 + 0,2 niyə bəzən 0,3-dən fərqlənir?",
+      "scheduled_local_time": "2026-12-26T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-26T03:57:10.843Z"
     }
   ]
 }
