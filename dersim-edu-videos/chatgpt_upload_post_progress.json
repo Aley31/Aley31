@@ -1405,8 +1405,13 @@
       "title": "İkilik 101101 onluq sistemdə hansı ədəddir?",
       "scheduled_local_time": "2026-12-26T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-26T03:57:10.843Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-26T03:57:10.843Z",
+      "request_id": "de1d9ead328147aaac0c6b3119409751",
+      "job_id": "12a96c6b7af543f182333ab41402022a",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-26T03:57:52.663Z"
     },
     {
       "path": "dersim-edu-videos/reel03_ikilik_toplama.mp4",
@@ -1415,8 +1420,13 @@
       "title": "İkilik sistemdə 1111 + 1 necə toplanır?",
       "scheduled_local_time": "2026-12-26T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-26T03:57:10.843Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-26T03:57:10.843Z",
+      "request_id": "d32090482d09469cac881667b278c924",
+      "job_id": "94a29eb1ae86486a8aa3e646e8f71d42",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-26T03:57:52.663Z"
     },
     {
       "path": "dersim-edu-videos/reel16_goy_niye_mavidir.mp4",
@@ -1425,8 +1435,13 @@
       "title": "Göy üzü niyə mavi görünür?",
       "scheduled_local_time": "2026-12-26T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-26T03:57:10.843Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-26T03:57:10.843Z",
+      "request_id": "cb9a8efbd04c43e0bed627f9c533d6a2",
+      "job_id": "088e3b1af3544ad094f6ec10a96aca1b",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-26T03:57:52.664Z"
     },
     {
       "path": "dersim-edu-videos/reel16_menfi_ededler.mp4",
@@ -1435,8 +1450,13 @@
       "title": "Kompüter mənfi ədədləri necə saxlayır?",
       "scheduled_local_time": "2026-12-26T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-26T03:57:10.843Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-26T03:57:10.843Z",
+      "request_id": "244958bbbe564bf9bb6b3498fcdaf067",
+      "job_id": "d3fa613db3674407be81bc8752e5fbf8",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-26T03:57:52.664Z"
     },
     {
       "path": "dersim-edu-videos/reel17_0_1_0_2.mp4",
@@ -1445,8 +1465,13 @@
       "title": "Kompüterdə 0,1 + 0,2 niyə bəzən 0,3-dən fərqlənir?",
       "scheduled_local_time": "2026-12-26T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-26T03:57:10.843Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-26T03:57:10.843Z",
+      "request_id": "dd88e83dbf144220b25a85f41a6e01d6",
+      "job_id": "467e4e5de73c440aba0ef3d47f2567bf",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-26T03:57:52.664Z"
     }
   ]
 }
