@@ -1495,8 +1495,13 @@
       "title": "4 × 4 şəbəkədə neçə kvadrat var?",
       "scheduled_local_time": "2026-12-27T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-27T04:01:34.844Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-27T04:01:34.844Z",
+      "request_id": "1c12ffe5887b48c9af84c0ba0451a15c",
+      "job_id": "d4fed06a187d4c3fa73068ed4dcc08d6",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-27T04:02:22.129Z"
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_07_Ad_gunu_paradoksu.mp4",
@@ -1505,8 +1510,13 @@
       "title": "Ad günü paradoksu: 23 nəfər kifayətdirmi?",
       "scheduled_local_time": "2026-12-27T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-27T04:01:34.844Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-27T04:01:34.844Z",
+      "request_id": "7c19cfa352c44f5689da2056bced9fe8",
+      "job_id": "224d407897bb4d3a968636d44680e0a1",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-27T04:02:22.129Z"
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_08_Uc_qapi_secimi_deyisme.mp4",
@@ -1515,8 +1525,13 @@
       "title": "Üç qapı məsələsində seçimi dəyişmək sərfəlidirmi?",
       "scheduled_local_time": "2026-12-27T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-27T04:01:34.844Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-27T04:01:34.844Z",
+      "request_id": "4d8f5d0e79c445d4b4c4833172e36cd8",
+      "job_id": "6bc4822cde03489da098b155b6a2077b",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-27T04:02:22.129Z"
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_09_Iki_qepik_en_azi_biri_yazi.mp4",
@@ -1525,8 +1540,13 @@
       "title": "İki qəpikdən ən azı biri yazıdırsa, hər ikisi yazı ola bilərmi?",
       "scheduled_local_time": "2026-12-27T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-27T04:01:34.844Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-27T04:01:34.844Z",
+      "request_id": "506a169a8b984fbb8d9d2ac12d1f14bf",
+      "job_id": "0d515fd20083472ab6887c5d744597b8",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-27T04:02:22.129Z"
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_11_Sekkiz_kure_iki_cekide.mp4",
@@ -1535,8 +1555,13 @@
       "title": "8 kürədən ağır olanı iki çəkidə necə tapmaq olar?",
       "scheduled_local_time": "2026-12-27T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-27T04:01:34.844Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-27T04:01:34.844Z",
+      "request_id": "bdba404653f241c5a821c722d43366c7",
+      "job_id": "379e00ffac7e43cdbf0379a2f920baa1",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-27T04:02:22.129Z"
     }
   ]
 }
