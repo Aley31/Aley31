@@ -1405,13 +1405,16 @@
       "title": "İkilik 101101 onluq sistemdə hansı ədəddir?",
       "scheduled_local_time": "2026-12-26T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-26T03:57:10.843Z",
       "request_id": "de1d9ead328147aaac0c6b3119409751",
       "job_id": "12a96c6b7af543f182333ab41402022a",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-26T03:57:52.663Z"
+      "updated_at": "2026-12-27T04:01:34.835Z",
+      "public_post_id": "18162276082513888",
+      "public_url": "https://www.instagram.com/reel/DhZmub3BSfH/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel03_ikilik_toplama.mp4",
@@ -1420,13 +1423,16 @@
       "title": "İkilik sistemdə 1111 + 1 necə toplanır?",
       "scheduled_local_time": "2026-12-26T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-26T03:57:10.843Z",
       "request_id": "d32090482d09469cac881667b278c924",
       "job_id": "94a29eb1ae86486a8aa3e646e8f71d42",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-26T03:57:52.663Z"
+      "updated_at": "2026-12-27T04:01:34.835Z",
+      "public_post_id": "18168697003497521",
+      "public_url": "https://www.instagram.com/reel/DhZ7ch-zY9Z/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel16_goy_niye_mavidir.mp4",
@@ -1435,13 +1441,16 @@
       "title": "Göy üzü niyə mavi görünür?",
       "scheduled_local_time": "2026-12-26T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-26T03:57:10.843Z",
       "request_id": "cb9a8efbd04c43e0bed627f9c533d6a2",
       "job_id": "088e3b1af3544ad094f6ec10a96aca1b",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-26T03:57:52.664Z"
+      "updated_at": "2026-12-27T04:01:34.835Z",
+      "public_post_id": "18135636913700798",
+      "public_url": "https://www.instagram.com/reel/DhaP71pRETE/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel16_menfi_ededler.mp4",
@@ -1450,13 +1459,16 @@
       "title": "Kompüter mənfi ədədləri necə saxlayır?",
       "scheduled_local_time": "2026-12-26T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-26T03:57:10.843Z",
       "request_id": "244958bbbe564bf9bb6b3498fcdaf067",
       "job_id": "d3fa613db3674407be81bc8752e5fbf8",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-26T03:57:52.664Z"
+      "updated_at": "2026-12-27T04:01:34.835Z",
+      "public_post_id": "18425686288087748",
+      "public_url": "https://www.instagram.com/reel/Dhakp1aMG4i/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel17_0_1_0_2.mp4",
@@ -1465,13 +1477,66 @@
       "title": "Kompüterdə 0,1 + 0,2 niyə bəzən 0,3-dən fərqlənir?",
       "scheduled_local_time": "2026-12-26T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-26T03:57:10.843Z",
       "request_id": "dd88e83dbf144220b25a85f41a6e01d6",
       "job_id": "467e4e5de73c440aba0ef3d47f2567bf",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-26T03:57:52.664Z"
+      "updated_at": "2026-12-27T04:01:34.835Z",
+      "public_post_id": "18126073043005713",
+      "public_url": "https://www.instagram.com/reel/Dha5IV8hANK/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_06_4x4_sebekede_kvadratlar.mp4",
+      "blob_sha": "bac2e59b5b6705982cccbe55722a8f4416e4bdab",
+      "platform": "instagram",
+      "title": "4 × 4 şəbəkədə neçə kvadrat var?",
+      "scheduled_local_time": "2026-12-27T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-27T04:01:34.844Z"
+    },
+    {
+      "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_07_Ad_gunu_paradoksu.mp4",
+      "blob_sha": "1865ef4353023999ae154aa24d71ffb36eff4605",
+      "platform": "instagram",
+      "title": "Ad günü paradoksu: 23 nəfər kifayətdirmi?",
+      "scheduled_local_time": "2026-12-27T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-27T04:01:34.844Z"
+    },
+    {
+      "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_08_Uc_qapi_secimi_deyisme.mp4",
+      "blob_sha": "18a9b63c6165307410c06f67684bc911312cbeab",
+      "platform": "instagram",
+      "title": "Üç qapı məsələsində seçimi dəyişmək sərfəlidirmi?",
+      "scheduled_local_time": "2026-12-27T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-27T04:01:34.844Z"
+    },
+    {
+      "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_09_Iki_qepik_en_azi_biri_yazi.mp4",
+      "blob_sha": "2705a2c82570915d7e725e96ecb478790e630d31",
+      "platform": "instagram",
+      "title": "İki qəpikdən ən azı biri yazıdırsa, hər ikisi yazı ola bilərmi?",
+      "scheduled_local_time": "2026-12-27T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-27T04:01:34.844Z"
+    },
+    {
+      "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_11_Sekkiz_kure_iki_cekide.mp4",
+      "blob_sha": "1456c44d26844a82c445ef67d9e93c97cdc2d442",
+      "platform": "instagram",
+      "title": "8 kürədən ağır olanı iki çəkidə necə tapmaq olar?",
+      "scheduled_local_time": "2026-12-27T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-27T04:01:34.844Z"
     }
   ]
 }
