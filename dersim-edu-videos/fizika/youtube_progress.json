@@ -1,4 +1,8 @@
 {
- "last_uploaded": 390,
- "note": "YouTube Dersim EDU channel: videos up to this number are uploaded (n=1 was published manually). Update after each run."
+ "last_uploaded": 392,
+ "note": "YouTube Dersim EDU channel: videos up to this number are uploaded (n=1 was published manually). Update after each run. | 2026-12-28: daily Windsor limit (100/day) hit; n=393 NOT uploaded, but n=394 and n=395 ARE already uploaded - skip them (never upload twice); upload 393 and continue from 396.",
+ "already_uploaded_skip": [
+  394,
+  395
+ ]
 }
