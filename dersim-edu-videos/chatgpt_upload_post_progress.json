@@ -1495,13 +1495,16 @@
       "title": "4 × 4 şəbəkədə neçə kvadrat var?",
       "scheduled_local_time": "2026-12-27T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-27T04:01:34.844Z",
       "request_id": "1c12ffe5887b48c9af84c0ba0451a15c",
       "job_id": "d4fed06a187d4c3fa73068ed4dcc08d6",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-27T04:02:22.129Z"
+      "updated_at": "2026-12-28T04:01:11.365Z",
+      "public_post_id": "18142749491508829",
+      "public_url": "https://www.instagram.com/reel/DhcLlO3A5Mx/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_07_Ad_gunu_paradoksu.mp4",
@@ -1510,13 +1513,16 @@
       "title": "Ad günü paradoksu: 23 nəfər kifayətdirmi?",
       "scheduled_local_time": "2026-12-27T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-27T04:01:34.844Z",
       "request_id": "7c19cfa352c44f5689da2056bced9fe8",
       "job_id": "224d407897bb4d3a968636d44680e0a1",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-27T04:02:22.129Z"
+      "updated_at": "2026-12-28T04:01:11.365Z",
+      "public_post_id": "17880622692636258",
+      "public_url": "https://www.instagram.com/reel/DhcgMS4gVBR/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_08_Uc_qapi_secimi_deyisme.mp4",
@@ -1525,13 +1531,16 @@
       "title": "Üç qapı məsələsində seçimi dəyişmək sərfəlidirmi?",
       "scheduled_local_time": "2026-12-27T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-27T04:01:34.844Z",
       "request_id": "4d8f5d0e79c445d4b4c4833172e36cd8",
       "job_id": "6bc4822cde03489da098b155b6a2077b",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-27T04:02:22.129Z"
+      "updated_at": "2026-12-28T04:01:11.365Z",
+      "public_post_id": "17974474338231302",
+      "public_url": "https://www.instagram.com/reel/Dhc0uhyxvWt/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_09_Iki_qepik_en_azi_biri_yazi.mp4",
@@ -1540,13 +1549,16 @@
       "title": "İki qəpikdən ən azı biri yazıdırsa, hər ikisi yazı ola bilərmi?",
       "scheduled_local_time": "2026-12-27T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-27T04:01:34.844Z",
       "request_id": "506a169a8b984fbb8d9d2ac12d1f14bf",
       "job_id": "0d515fd20083472ab6887c5d744597b8",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-27T04:02:22.129Z"
+      "updated_at": "2026-12-28T04:01:11.365Z",
+      "public_post_id": "17923049985520759",
+      "public_url": "https://www.instagram.com/reel/DhdJZ56ORKR/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_11_Sekkiz_kure_iki_cekide.mp4",
@@ -1555,13 +1567,66 @@
       "title": "8 kürədən ağır olanı iki çəkidə necə tapmaq olar?",
       "scheduled_local_time": "2026-12-27T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-27T04:01:34.844Z",
       "request_id": "bdba404653f241c5a821c722d43366c7",
       "job_id": "379e00ffac7e43cdbf0379a2f920baa1",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-27T04:02:22.129Z"
+      "updated_at": "2026-12-28T04:01:11.365Z",
+      "public_post_id": "18202506169395183",
+      "public_url": "https://www.instagram.com/reel/Dhdd7xzgWyu/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_02_Pifaqor_teoremi_nerdivan.mp4",
+      "blob_sha": "e906dfa5ac098f7870faafeb1cad42374a0fe864",
+      "platform": "instagram",
+      "title": "Pifaqor teoremi ilə nərdivanın çatdığı hündürlüyü tapaq",
+      "scheduled_local_time": "2026-12-28T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-28T04:01:11.376Z"
+    },
+    {
+      "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_10_Bes_yazi_altinci_atis.mp4",
+      "blob_sha": "e8493cd0a3e3ef3fcc02825b428f2b302d8f5f15",
+      "platform": "instagram",
+      "title": "Beş dəfə yazı gəlibsə, altıncı atışda ehtimal dəyişirmi?",
+      "scheduled_local_time": "2026-12-28T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-28T04:01:11.376Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel14_dalaq.mp4",
+      "blob_sha": "218249a66743c490a02f4ccd2e23096e430ae3f3",
+      "platform": "instagram",
+      "title": "Dalaq nə iş görür?",
+      "scheduled_local_time": "2026-12-28T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-28T04:01:11.376Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel19_dirsek_zerbesi.mp4",
+      "blob_sha": "c89eb380c2e88bc90d9e133e059c38b66b88cb0e",
+      "platform": "instagram",
+      "title": "Dirsəyə zərbə dəyəndə niyə əldə iynələnmə hiss olunur?",
+      "scheduled_local_time": "2026-12-28T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-28T04:01:11.376Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel20_ari_reqsi.mp4",
+      "blob_sha": "20822a14656a597f8a1474567c90349429bdef87",
+      "platform": "instagram",
+      "title": "Arılar qidanın istiqamətini rəqslə necə bildirir?",
+      "scheduled_local_time": "2026-12-28T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-28T04:01:11.376Z"
     }
   ]
 }
