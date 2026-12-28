@@ -1585,8 +1585,13 @@
       "title": "Pifaqor teoremi ilə nərdivanın çatdığı hündürlüyü tapaq",
       "scheduled_local_time": "2026-12-28T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-28T04:01:11.376Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-28T04:01:11.376Z",
+      "request_id": "abd63df58b004f55b91b80a06f31e135",
+      "job_id": "ed34cfb793fd433da213c92b8a421c7e",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-28T04:01:50.953Z"
     },
     {
       "path": "dersim-edu-videos/kimya-riyaziyyat/Dersim_EDU_Riyaziyyat_10_Bes_yazi_altinci_atis.mp4",
@@ -1595,8 +1600,13 @@
       "title": "Beş dəfə yazı gəlibsə, altıncı atışda ehtimal dəyişirmi?",
       "scheduled_local_time": "2026-12-28T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-28T04:01:11.376Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-28T04:01:11.376Z",
+      "request_id": "a49928829a344755ac29c7958f15225c",
+      "job_id": "669900d31fbb4f6f9d59a59348ce451e",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-28T04:01:50.953Z"
     },
     {
       "path": "dersim-edu-videos/reel14_dalaq.mp4",
@@ -1605,8 +1615,13 @@
       "title": "Dalaq nə iş görür?",
       "scheduled_local_time": "2026-12-28T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-28T04:01:11.376Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-28T04:01:11.376Z",
+      "request_id": "95fe5a43d2f14afb94156abba9b20466",
+      "job_id": "e758ef6449574ded85a68b818aa31e99",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-28T04:01:50.953Z"
     },
     {
       "path": "dersim-edu-videos/reel19_dirsek_zerbesi.mp4",
@@ -1615,8 +1630,13 @@
       "title": "Dirsəyə zərbə dəyəndə niyə əldə iynələnmə hiss olunur?",
       "scheduled_local_time": "2026-12-28T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-28T04:01:11.376Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-28T04:01:11.376Z",
+      "request_id": "740f1120f36947fb99be97b4dab9de4a",
+      "job_id": "41647fb156274b1dacd4d1d95b68c442",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-28T04:01:50.953Z"
     },
     {
       "path": "dersim-edu-videos/reel20_ari_reqsi.mp4",
@@ -1625,8 +1645,13 @@
       "title": "Arılar qidanın istiqamətini rəqslə necə bildirir?",
       "scheduled_local_time": "2026-12-28T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-28T04:01:11.376Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-28T04:01:11.376Z",
+      "request_id": "e3d2681f7eeb4b2fbf75ca8b94aa83d4",
+      "job_id": "b90fd43b731840bfb1e7cb030ce265f8",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-28T04:01:50.953Z"
     }
   ]
 }
