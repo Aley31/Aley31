@@ -1675,8 +1675,13 @@
       "title": "Nazik bağırsaqdakı xovlar nə iş görür?",
       "scheduled_local_time": "2026-12-29T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-29T04:03:54.488Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-29T04:03:54.488Z",
+      "request_id": "9591bee9be784176a41cd4f10e8c6da9",
+      "job_id": "4bcec1981bc04446a153a1af33c04aab",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-29T04:04:35.587Z"
     },
     {
       "path": "dersim-edu-videos/reel13_qaraciyer_qan.mp4",
@@ -1685,8 +1690,13 @@
       "title": "Qapı venası qanı qaraciyərə necə daşıyır?",
       "scheduled_local_time": "2026-12-29T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-29T04:03:54.488Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-29T04:03:54.488Z",
+      "request_id": "8db208e9c55f47749988a65e12bac1d4",
+      "job_id": "5724384a49a14ed6b06afa9dd4a018fa",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-29T04:04:35.587Z"
     },
     {
       "path": "dersim-edu-videos/reel17_qulaq_tarazliq_kanallari.mp4",
@@ -1695,8 +1705,13 @@
       "title": "Daxili qulaq tarazlığı necə hiss edir?",
       "scheduled_local_time": "2026-12-29T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-29T04:03:54.488Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-29T04:03:54.488Z",
+      "request_id": "f2423eec8d0a41d990e1cd14784a9b65",
+      "job_id": "85eb6b7e870a417c9f29ae05aaedd12f",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-29T04:04:35.587Z"
     },
     {
       "path": "dersim-edu-videos/reel18_goz_kor_noqtesi.mp4",
@@ -1705,8 +1720,13 @@
       "title": "Gözdə kor nöqtə niyə yaranır?",
       "scheduled_local_time": "2026-12-29T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-29T04:03:54.488Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-29T04:03:54.488Z",
+      "request_id": "301e3c048c694276bf94039194fd3718",
+      "job_id": "9e611789c9c24a8bac133c9ea5bbe685",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-29T04:04:35.587Z"
     },
     {
       "path": "dersim-edu-videos/reel21_diz_qapagi.mp4",
@@ -1715,8 +1735,13 @@
       "title": "Diz qapağı hərəkətə necə kömək edir?",
       "scheduled_local_time": "2026-12-29T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-29T04:03:54.488Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-29T04:03:54.488Z",
+      "request_id": "382e497cd8994450be570573de0678ad",
+      "job_id": "4bf015376eae499784c0f12f21be2bb1",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-29T04:04:35.587Z"
     }
   ]
 }
