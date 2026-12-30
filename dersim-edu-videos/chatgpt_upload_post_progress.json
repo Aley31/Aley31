@@ -1675,13 +1675,16 @@
       "title": "Nazik bağırsaqdakı xovlar nə iş görür?",
       "scheduled_local_time": "2026-12-29T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-29T04:03:54.488Z",
       "request_id": "9591bee9be784176a41cd4f10e8c6da9",
       "job_id": "4bcec1981bc04446a153a1af33c04aab",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-29T04:04:35.587Z"
+      "updated_at": "2026-12-30T03:57:41.103Z",
+      "public_post_id": "18029303246717802",
+      "public_url": "https://www.instagram.com/reel/DhhVHGZBMA-/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel13_qaraciyer_qan.mp4",
@@ -1690,13 +1693,16 @@
       "title": "Qapı venası qanı qaraciyərə necə daşıyır?",
       "scheduled_local_time": "2026-12-29T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-29T04:03:54.488Z",
       "request_id": "8db208e9c55f47749988a65e12bac1d4",
       "job_id": "5724384a49a14ed6b06afa9dd4a018fa",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-29T04:04:35.587Z"
+      "updated_at": "2026-12-30T03:57:41.103Z",
+      "public_post_id": "18125252930591600",
+      "public_url": "https://www.instagram.com/reel/DhhptjUvgDc/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel17_qulaq_tarazliq_kanallari.mp4",
@@ -1705,13 +1711,16 @@
       "title": "Daxili qulaq tarazlığı necə hiss edir?",
       "scheduled_local_time": "2026-12-29T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-29T04:03:54.488Z",
       "request_id": "f2423eec8d0a41d990e1cd14784a9b65",
       "job_id": "85eb6b7e870a417c9f29ae05aaedd12f",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-29T04:04:35.587Z"
+      "updated_at": "2026-12-30T03:57:41.103Z",
+      "public_post_id": "18022110641968138",
+      "public_url": "https://www.instagram.com/reel/Dhh-UfmszoD/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel18_goz_kor_noqtesi.mp4",
@@ -1720,13 +1729,16 @@
       "title": "Gözdə kor nöqtə niyə yaranır?",
       "scheduled_local_time": "2026-12-29T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-29T04:03:54.488Z",
       "request_id": "301e3c048c694276bf94039194fd3718",
       "job_id": "9e611789c9c24a8bac133c9ea5bbe685",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-29T04:04:35.587Z"
+      "updated_at": "2026-12-30T03:57:41.103Z",
+      "public_post_id": "17894691567624081",
+      "public_url": "https://www.instagram.com/reel/DhiS6u-tsjk/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel21_diz_qapagi.mp4",
@@ -1735,13 +1747,66 @@
       "title": "Diz qapağı hərəkətə necə kömək edir?",
       "scheduled_local_time": "2026-12-29T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-29T04:03:54.488Z",
       "request_id": "382e497cd8994450be570573de0678ad",
       "job_id": "4bf015376eae499784c0f12f21be2bb1",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-29T04:04:35.587Z"
+      "updated_at": "2026-12-30T03:57:41.103Z",
+      "public_post_id": "18000454701068156",
+      "public_url": "https://www.instagram.com/reel/DhinhXXN_MO/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/reel16_beyin_beyincik.mp4",
+      "blob_sha": "ffe46627f3a3ecebe74782732d149644294504a0",
+      "platform": "instagram",
+      "title": "Beyin yarımkürələrinin payları nə iş görür?",
+      "scheduled_local_time": "2026-12-30T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-30T03:57:41.107Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel21_sud_seker_laktoza.mp4",
+      "blob_sha": "bd0d0505686b5290e79d30a56f597b8ef13ea1d6",
+      "platform": "instagram",
+      "title": "Süd şəkəri laktoza necə parçalanır?",
+      "scheduled_local_time": "2026-12-30T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-30T03:57:41.107Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel22_ciyin_canaq.mp4",
+      "blob_sha": "e2ad8e574da74a4aafc3440b0104b0df23ffd9ef",
+      "platform": "instagram",
+      "title": "Çiyin oynağı niyə bu qədər sərbəst hərəkət edir?",
+      "scheduled_local_time": "2026-12-30T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-30T03:57:41.107Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel22_sinir_impulsu.mp4",
+      "blob_sha": "eabbb9144581b0bfd80218c6c0f705699ed9d535",
+      "platform": "instagram",
+      "title": "Sinir impulsu neyron boyunca necə yayılır?",
+      "scheduled_local_time": "2026-12-30T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-30T03:57:41.107Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel25_disk_sinir.mp4",
+      "blob_sha": "d70b2beeb3e18a2dc248d9b005bc7ad201847637",
+      "platform": "instagram",
+      "title": "Fəqərəarası disk sinir kökünə necə təzyiq edə bilər?",
+      "scheduled_local_time": "2026-12-30T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-30T03:57:41.107Z"
     }
   ]
 }
