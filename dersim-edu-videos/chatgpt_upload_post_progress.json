@@ -1765,8 +1765,13 @@
       "title": "Beyin yarımkürələrinin payları nə iş görür?",
       "scheduled_local_time": "2026-12-30T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-30T03:57:41.107Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-30T03:57:41.107Z",
+      "request_id": "b08eb6a94eb845a7a4029eb7f96c0ef3",
+      "job_id": "4c4f8089fdb34bd885dd288797a19b1d",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-30T03:58:21.159Z"
     },
     {
       "path": "dersim-edu-videos/reel21_sud_seker_laktoza.mp4",
@@ -1775,8 +1780,13 @@
       "title": "Süd şəkəri laktoza necə parçalanır?",
       "scheduled_local_time": "2026-12-30T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-30T03:57:41.107Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-30T03:57:41.107Z",
+      "request_id": "89099eefb0fb489f93ce1aed8fb589f4",
+      "job_id": "db03da639d19459ea38e53eda8df59b9",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-30T03:58:21.159Z"
     },
     {
       "path": "dersim-edu-videos/reel22_ciyin_canaq.mp4",
@@ -1785,8 +1795,13 @@
       "title": "Çiyin oynağı niyə bu qədər sərbəst hərəkət edir?",
       "scheduled_local_time": "2026-12-30T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-30T03:57:41.107Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-30T03:57:41.107Z",
+      "request_id": "8fd70e2f75e14b519d6a7a22124fe6b6",
+      "job_id": "c84f197656a44cad8f038f216f3ebd6f",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-30T03:58:21.159Z"
     },
     {
       "path": "dersim-edu-videos/reel22_sinir_impulsu.mp4",
@@ -1795,8 +1810,13 @@
       "title": "Sinir impulsu neyron boyunca necə yayılır?",
       "scheduled_local_time": "2026-12-30T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-30T03:57:41.107Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-30T03:57:41.107Z",
+      "request_id": "4dac29463ef84ed2886f8fee954f7dd5",
+      "job_id": "d6d000ede50d4344b67a98c2d72c5484",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-30T03:58:21.159Z"
     },
     {
       "path": "dersim-edu-videos/reel25_disk_sinir.mp4",
@@ -1805,8 +1825,13 @@
       "title": "Fəqərəarası disk sinir kökünə necə təzyiq edə bilər?",
       "scheduled_local_time": "2026-12-30T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-30T03:57:41.107Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-30T03:57:41.107Z",
+      "request_id": "bb2b894ec412419291e79830628eeb63",
+      "job_id": "00fe94d5a6ee4315aa9f9d821631d469",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-30T03:58:21.159Z"
     }
   ]
 }
