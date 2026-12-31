@@ -1855,8 +1855,13 @@
       "title": "Sağ və sol ağciyərin payları niyə fərqlidir?",
       "scheduled_local_time": "2026-12-31T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-31T04:06:55.723Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-31T04:06:55.723Z",
+      "request_id": "f86f4b01a36748949c6d85227d04c80e",
+      "job_id": "6cd50660c99c405f85bb1bc0fd26676a",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-31T04:07:32.712Z"
     },
     {
       "path": "dersim-edu-videos/reel28_qida_nefes_yolu.mp4",
@@ -1865,8 +1870,13 @@
       "title": "Qida udanda nəfəs yolu necə qorunur?",
       "scheduled_local_time": "2026-12-31T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-31T04:06:55.723Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-31T04:06:55.723Z",
+      "request_id": "a72135e7b3b14f62839fdbf02d5b251d",
+      "job_id": "992c1822a85e40a594823749347a414a",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-31T04:07:32.713Z"
     },
     {
       "path": "dersim-edu-videos/reel30_sol_madecik.mp4",
@@ -1875,8 +1885,13 @@
       "title": "Ürəyin sol mədəciyinin divarı niyə qalındır?",
       "scheduled_local_time": "2026-12-31T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-31T04:06:55.723Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-31T04:06:55.723Z",
+      "request_id": "308ea51eb85542edae1eab046947f809",
+      "job_id": "31a1544914ab43e6aca4dc8595c0a9ac",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-31T04:07:32.713Z"
     },
     {
       "path": "dersim-edu-videos/reel33_sidik_yollari.mp4",
@@ -1885,8 +1900,13 @@
       "title": "Sidik böyrəkdən sidik kisəsinə necə çatır?",
       "scheduled_local_time": "2026-12-31T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-31T04:06:55.723Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-31T04:06:55.723Z",
+      "request_id": "478973301b84400db30c38dbc7daa595",
+      "job_id": "bb611d1f56154067957aa1f5a6787558",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-31T04:07:32.713Z"
     },
     {
       "path": "dersim-edu-videos/reel34_nefron.mp4",
@@ -1895,8 +1915,13 @@
       "title": "Nefronun hissələri böyrəyin harasında yerləşir?",
       "scheduled_local_time": "2026-12-31T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2026-12-31T04:06:55.723Z"
+      "status": "scheduled",
+      "reserved_at": "2026-12-31T04:06:55.723Z",
+      "request_id": "cb347777ab484a269906c1a94ae8a5a4",
+      "job_id": "0dc9d63f1fe8419585da8e13435d3822",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2026-12-31T04:07:32.713Z"
     }
   ]
 }
