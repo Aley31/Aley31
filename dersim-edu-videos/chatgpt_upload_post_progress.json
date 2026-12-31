@@ -1765,13 +1765,16 @@
       "title": "Beyin yarımkürələrinin payları nə iş görür?",
       "scheduled_local_time": "2026-12-30T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-30T03:57:41.107Z",
       "request_id": "b08eb6a94eb845a7a4029eb7f96c0ef3",
       "job_id": "4c4f8089fdb34bd885dd288797a19b1d",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-30T03:58:21.159Z"
+      "updated_at": "2026-12-31T04:06:55.713Z",
+      "public_post_id": "18120932474171167",
+      "public_url": "https://www.instagram.com/reel/Dhj56BxOcR-/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel21_sud_seker_laktoza.mp4",
@@ -1780,13 +1783,16 @@
       "title": "Süd şəkəri laktoza necə parçalanır?",
       "scheduled_local_time": "2026-12-30T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-30T03:57:41.107Z",
       "request_id": "89099eefb0fb489f93ce1aed8fb589f4",
       "job_id": "db03da639d19459ea38e53eda8df59b9",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-30T03:58:21.159Z"
+      "updated_at": "2026-12-31T04:06:55.713Z",
+      "public_post_id": "18103416386680648",
+      "public_url": "https://www.instagram.com/reel/DhkOhBZI2ab/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel22_ciyin_canaq.mp4",
@@ -1795,13 +1801,16 @@
       "title": "Çiyin oynağı niyə bu qədər sərbəst hərəkət edir?",
       "scheduled_local_time": "2026-12-30T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-30T03:57:41.107Z",
       "request_id": "8fd70e2f75e14b519d6a7a22124fe6b6",
       "job_id": "c84f197656a44cad8f038f216f3ebd6f",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-30T03:58:21.159Z"
+      "updated_at": "2026-12-31T04:06:55.713Z",
+      "public_post_id": "18136059839475474",
+      "public_url": "https://www.instagram.com/reel/DhkjHfLTxer/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel22_sinir_impulsu.mp4",
@@ -1810,13 +1819,16 @@
       "title": "Sinir impulsu neyron boyunca necə yayılır?",
       "scheduled_local_time": "2026-12-30T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-30T03:57:41.107Z",
       "request_id": "4dac29463ef84ed2886f8fee954f7dd5",
       "job_id": "d6d000ede50d4344b67a98c2d72c5484",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-30T03:58:21.159Z"
+      "updated_at": "2026-12-31T04:06:55.713Z",
+      "public_post_id": "18191727097423513",
+      "public_url": "https://www.instagram.com/reel/Dhk3uMPodat/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel25_disk_sinir.mp4",
@@ -1825,13 +1837,66 @@
       "title": "Fəqərəarası disk sinir kökünə necə təzyiq edə bilər?",
       "scheduled_local_time": "2026-12-30T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-30T03:57:41.107Z",
       "request_id": "bb2b894ec412419291e79830628eeb63",
       "job_id": "00fe94d5a6ee4315aa9f9d821631d469",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-30T03:58:21.159Z"
+      "updated_at": "2026-12-31T04:06:55.713Z",
+      "public_post_id": "17906936088678902",
+      "public_url": "https://www.instagram.com/reel/DhlMT8EB_RQ/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/reel26_sag_sol_agciyer.mp4",
+      "blob_sha": "5577b69de519490593b6019c0f4f0b8b2c9ed284",
+      "platform": "instagram",
+      "title": "Sağ və sol ağciyərin payları niyə fərqlidir?",
+      "scheduled_local_time": "2026-12-31T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-31T04:06:55.723Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel28_qida_nefes_yolu.mp4",
+      "blob_sha": "073472ed016bc5360810a82f41b30dd4405c0f9c",
+      "platform": "instagram",
+      "title": "Qida udanda nəfəs yolu necə qorunur?",
+      "scheduled_local_time": "2026-12-31T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-31T04:06:55.723Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel30_sol_madecik.mp4",
+      "blob_sha": "55111972888450f9dd16db9cf585a757a4817d2d",
+      "platform": "instagram",
+      "title": "Ürəyin sol mədəciyinin divarı niyə qalındır?",
+      "scheduled_local_time": "2026-12-31T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-31T04:06:55.723Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel33_sidik_yollari.mp4",
+      "blob_sha": "a6def4b4e08eba4d01e9c757c7a78402b720d970",
+      "platform": "instagram",
+      "title": "Sidik böyrəkdən sidik kisəsinə necə çatır?",
+      "scheduled_local_time": "2026-12-31T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-31T04:06:55.723Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel34_nefron.mp4",
+      "blob_sha": "d2fd59f0e844b0ed533badbb9104745f3ef06a26",
+      "platform": "instagram",
+      "title": "Nefronun hissələri böyrəyin harasında yerləşir?",
+      "scheduled_local_time": "2026-12-31T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2026-12-31T04:06:55.723Z"
     }
   ]
 }
