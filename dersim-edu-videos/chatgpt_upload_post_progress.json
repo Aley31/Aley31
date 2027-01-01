@@ -1855,13 +1855,16 @@
       "title": "Sağ və sol ağciyərin payları niyə fərqlidir?",
       "scheduled_local_time": "2026-12-31T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-31T04:06:55.723Z",
       "request_id": "f86f4b01a36748949c6d85227d04c80e",
       "job_id": "6cd50660c99c405f85bb1bc0fd26676a",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-31T04:07:32.712Z"
+      "updated_at": "2027-01-01T04:01:18.864Z",
+      "public_post_id": "17962402626291612",
+      "public_url": "https://www.instagram.com/reel/Dhmes_uCpVH/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel28_qida_nefes_yolu.mp4",
@@ -1870,13 +1873,16 @@
       "title": "Qida udanda nəfəs yolu necə qorunur?",
       "scheduled_local_time": "2026-12-31T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-31T04:06:55.723Z",
       "request_id": "a72135e7b3b14f62839fdbf02d5b251d",
       "job_id": "992c1822a85e40a594823749347a414a",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-31T04:07:32.713Z"
+      "updated_at": "2027-01-01T04:01:18.864Z",
+      "public_post_id": "18125503381951353",
+      "public_url": "https://www.instagram.com/reel/DhmzULkSjoy/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel30_sol_madecik.mp4",
@@ -1885,13 +1891,16 @@
       "title": "Ürəyin sol mədəciyinin divarı niyə qalındır?",
       "scheduled_local_time": "2026-12-31T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-31T04:06:55.723Z",
       "request_id": "308ea51eb85542edae1eab046947f809",
       "job_id": "31a1544914ab43e6aca4dc8595c0a9ac",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-31T04:07:32.713Z"
+      "updated_at": "2027-01-01T04:01:18.864Z",
+      "public_post_id": "18482542906136733",
+      "public_url": "https://www.instagram.com/reel/DhnH5-po1O7/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel33_sidik_yollari.mp4",
@@ -1900,13 +1909,16 @@
       "title": "Sidik böyrəkdən sidik kisəsinə necə çatır?",
       "scheduled_local_time": "2026-12-31T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-31T04:06:55.723Z",
       "request_id": "478973301b84400db30c38dbc7daa595",
       "job_id": "bb611d1f56154067957aa1f5a6787558",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-31T04:07:32.713Z"
+      "updated_at": "2027-01-01T04:01:18.864Z",
+      "public_post_id": "18164309644520003",
+      "public_url": "https://www.instagram.com/reel/DhncltHhHi5/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel34_nefron.mp4",
@@ -1915,13 +1927,66 @@
       "title": "Nefronun hissələri böyrəyin harasında yerləşir?",
       "scheduled_local_time": "2026-12-31T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2026-12-31T04:06:55.723Z",
       "request_id": "cb347777ab484a269906c1a94ae8a5a4",
       "job_id": "0dc9d63f1fe8419585da8e13435d3822",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2026-12-31T04:07:32.713Z"
+      "updated_at": "2027-01-01T04:01:18.864Z",
+      "public_post_id": "17987403873136844",
+      "public_url": "https://www.instagram.com/reel/DhnxGKwOBn0/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/reel12_bitki_kutlesi.mp4",
+      "blob_sha": "ec0006d118a8123fb20261e743be57173a2f9982",
+      "platform": "instagram",
+      "title": "Bitkinin kütləsi haradan gəlir?",
+      "scheduled_local_time": "2027-01-01T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-01T04:01:18.876Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel13_agac_suyu.mp4",
+      "blob_sha": "1b9f07ed1671c3bc8ea9b60ddc7f4b0ede1ad17c",
+      "platform": "instagram",
+      "title": "Su ağacın kökündən yarpaqlarına necə qalxır?",
+      "scheduled_local_time": "2027-01-01T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-01T04:01:18.876Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel15_kartof_osmos.mp4",
+      "blob_sha": "7fa6f35ab76ce750d6de99a8a39e9151a6477ca0",
+      "platform": "instagram",
+      "title": "Osmos nədir? Kartof nümunəsi",
+      "scheduled_local_time": "2027-01-01T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-01T04:01:18.876Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel20_mil_suyaqi_firlanma.mp4",
+      "blob_sha": "b0e1a44b95bbdff6bb534c0a8ee36d9275b317a2",
+      "platform": "instagram",
+      "title": "Ovucu yuxarı çevirəndə ön qolda nə baş verir?",
+      "scheduled_local_time": "2027-01-01T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-01T04:01:18.876Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel24_atlas_ox.mp4",
+      "blob_sha": "a515737e296f0a634667a3c748b1e245af9d8561",
+      "platform": "instagram",
+      "title": "Atlas fəqərəsi başın hərəkətinə necə kömək edir?",
+      "scheduled_local_time": "2027-01-01T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-01T04:01:18.876Z"
     }
   ]
 }
