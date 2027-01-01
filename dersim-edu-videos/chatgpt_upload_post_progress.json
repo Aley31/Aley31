@@ -1945,8 +1945,13 @@
       "title": "Bitkinin kütləsi haradan gəlir?",
       "scheduled_local_time": "2027-01-01T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-01T04:01:18.876Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-01T04:01:18.876Z",
+      "request_id": "b2b637ea6edf4dcc92a3cd759c9c961a",
+      "job_id": "471b1f42137c4950956b055e12154f9b",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-01T04:02:00.769Z"
     },
     {
       "path": "dersim-edu-videos/reel13_agac_suyu.mp4",
@@ -1955,8 +1960,13 @@
       "title": "Su ağacın kökündən yarpaqlarına necə qalxır?",
       "scheduled_local_time": "2027-01-01T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-01T04:01:18.876Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-01T04:01:18.876Z",
+      "request_id": "ce4e5c76f0ae4c4a9870e3e8124bbd89",
+      "job_id": "0c4c878a549b4ef3a2b127c11303044b",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-01T04:02:00.769Z"
     },
     {
       "path": "dersim-edu-videos/reel15_kartof_osmos.mp4",
@@ -1965,8 +1975,13 @@
       "title": "Osmos nədir? Kartof nümunəsi",
       "scheduled_local_time": "2027-01-01T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-01T04:01:18.876Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-01T04:01:18.876Z",
+      "request_id": "2122ce3144b44296a78af6ec9ad50eeb",
+      "job_id": "fbfd8fe0c6de4bc98dce00d74dd0143e",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-01T04:02:00.769Z"
     },
     {
       "path": "dersim-edu-videos/reel20_mil_suyaqi_firlanma.mp4",
@@ -1975,8 +1990,13 @@
       "title": "Ovucu yuxarı çevirəndə ön qolda nə baş verir?",
       "scheduled_local_time": "2027-01-01T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-01T04:01:18.876Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-01T04:01:18.876Z",
+      "request_id": "ac22a1a7c55a439a9d7465e281edb10e",
+      "job_id": "7fc2f964913d43ae9b8eb33747f4591a",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-01T04:02:00.769Z"
     },
     {
       "path": "dersim-edu-videos/reel24_atlas_ox.mp4",
@@ -1985,8 +2005,13 @@
       "title": "Atlas fəqərəsi başın hərəkətinə necə kömək edir?",
       "scheduled_local_time": "2027-01-01T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-01T04:01:18.876Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-01T04:01:18.876Z",
+      "request_id": "dbd07095a15e4fd5bc201e2a18dba5ff",
+      "job_id": "2d2a6b08ff7347c7af1b9809030e2708",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-01T04:02:00.769Z"
     }
   ]
 }
