@@ -2035,8 +2035,13 @@
       "title": "Mədəaltı vəzinin həzm şirəsi bağırsağa necə çatır?",
       "scheduled_local_time": "2027-01-02T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-02T03:59:56.801Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-02T03:59:56.801Z",
+      "request_id": "3ccdd570ac314a97b17acf76510a4d1d",
+      "job_id": "542cd6e61d77422c9024f9554e93c397",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-02T04:00:39.687Z"
     },
     {
       "path": "dersim-edu-videos/reel27_diafragma.mp4",
@@ -2045,8 +2050,13 @@
       "title": "Nəfəs alanda diafraqma necə hərəkət edir?",
       "scheduled_local_time": "2027-01-02T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-02T03:59:56.801Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-02T03:59:56.801Z",
+      "request_id": "20ec37ac9aea4757ab134eacd1a95f57",
+      "job_id": "4ff063b61b1c4afca28b4baff159d518",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-02T04:00:39.687Z"
     },
     {
       "path": "dersim-edu-videos/reel29_agciyer_arteriyasi.mp4",
@@ -2055,8 +2065,13 @@
       "title": "Ağciyər arteriyası hansı qanı daşıyır?",
       "scheduled_local_time": "2027-01-02T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-02T03:59:56.801Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-02T03:59:56.801Z",
+      "request_id": "e4b58d469342420c8a06a0eb4a8cf11d",
+      "job_id": "2e34eb715ef248258b59b86288237c1b",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-02T04:00:39.687Z"
     },
     {
       "path": "dersim-edu-videos/reel31_koronar_arteriyalar.mp4",
@@ -2065,8 +2080,13 @@
       "title": "Koronar arteriyalar ürəyi necə qanla təmin edir?",
       "scheduled_local_time": "2027-01-02T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-02T03:59:56.801Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-02T03:59:56.801Z",
+      "request_id": "712212ec10a54e33ade8dc5c0e3e71f7",
+      "job_id": "e097752d7bdb4663a7c55b93663ebc9a",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-02T04:00:39.687Z"
     },
     {
       "path": "dersim-edu-videos/reel32_urek_qapaqlari.mp4",
@@ -2075,8 +2095,13 @@
       "title": "Ürək qapaqları qanın geri axmasının qarşısını necə alır?",
       "scheduled_local_time": "2027-01-02T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "reserved",
-      "reserved_at": "2027-01-02T03:59:56.801Z"
+      "status": "scheduled",
+      "reserved_at": "2027-01-02T03:59:56.801Z",
+      "request_id": "9a9a1cbd5a854a2f937da1e7e051d6fa",
+      "job_id": "99b494582fb64783b0ceaf9258d96d1d",
+      "scheduler_confirmed": true,
+      "scheduler_status": "pending",
+      "updated_at": "2027-01-02T04:00:39.687Z"
     }
   ]
 }
