@@ -1945,13 +1945,16 @@
       "title": "Bitkinin kütləsi haradan gəlir?",
       "scheduled_local_time": "2027-01-01T09:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2027-01-01T04:01:18.876Z",
       "request_id": "b2b637ea6edf4dcc92a3cd759c9c961a",
       "job_id": "471b1f42137c4950956b055e12154f9b",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2027-01-01T04:02:00.769Z"
+      "updated_at": "2027-01-02T03:59:56.791Z",
+      "public_post_id": "18124026023050101",
+      "public_url": "https://www.instagram.com/reel/DhpDfuMBssz/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel13_agac_suyu.mp4",
@@ -1960,13 +1963,16 @@
       "title": "Su ağacın kökündən yarpaqlarına necə qalxır?",
       "scheduled_local_time": "2027-01-01T12:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2027-01-01T04:01:18.876Z",
       "request_id": "ce4e5c76f0ae4c4a9870e3e8124bbd89",
       "job_id": "0c4c878a549b4ef3a2b127c11303044b",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2027-01-01T04:02:00.769Z"
+      "updated_at": "2027-01-02T03:59:56.791Z",
+      "public_post_id": "18477988573189639",
+      "public_url": "https://www.instagram.com/reel/DhpYGbTvSaN/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel15_kartof_osmos.mp4",
@@ -1975,13 +1981,16 @@
       "title": "Osmos nədir? Kartof nümunəsi",
       "scheduled_local_time": "2027-01-01T15:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2027-01-01T04:01:18.876Z",
       "request_id": "2122ce3144b44296a78af6ec9ad50eeb",
       "job_id": "fbfd8fe0c6de4bc98dce00d74dd0143e",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2027-01-01T04:02:00.769Z"
+      "updated_at": "2027-01-02T03:59:56.791Z",
+      "public_post_id": "18425853562081189",
+      "public_url": "https://www.instagram.com/reel/DhpstaQM0dZ/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel20_mil_suyaqi_firlanma.mp4",
@@ -1990,13 +1999,16 @@
       "title": "Ovucu yuxarı çevirəndə ön qolda nə baş verir?",
       "scheduled_local_time": "2027-01-01T18:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2027-01-01T04:01:18.876Z",
       "request_id": "ac22a1a7c55a439a9d7465e281edb10e",
       "job_id": "7fc2f964913d43ae9b8eb33747f4591a",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2027-01-01T04:02:00.769Z"
+      "updated_at": "2027-01-02T03:59:56.791Z",
+      "public_post_id": "18034252790876111",
+      "public_url": "https://www.instagram.com/reel/DhqBY8NiC2K/",
+      "error": null
     },
     {
       "path": "dersim-edu-videos/reel24_atlas_ox.mp4",
@@ -2005,13 +2017,66 @@
       "title": "Atlas fəqərəsi başın hərəkətinə necə kömək edir?",
       "scheduled_local_time": "2027-01-01T21:30:00+04:00",
       "timezone": "Asia/Baku",
-      "status": "scheduled",
+      "status": "completed",
       "reserved_at": "2027-01-01T04:01:18.876Z",
       "request_id": "dbd07095a15e4fd5bc201e2a18dba5ff",
       "job_id": "2d2a6b08ff7347c7af1b9809030e2708",
       "scheduler_confirmed": true,
       "scheduler_status": "pending",
-      "updated_at": "2027-01-01T04:02:00.769Z"
+      "updated_at": "2027-01-02T03:59:56.791Z",
+      "public_post_id": "17949916587404881",
+      "public_url": "https://www.instagram.com/reel/DhqWkaLvjMZ/",
+      "error": null
+    },
+    {
+      "path": "dersim-edu-videos/reel11_madealti_vezi.mp4",
+      "blob_sha": "47a94ae166ec18e29becfda556dac774e7e753f8",
+      "platform": "instagram",
+      "title": "Mədəaltı vəzinin həzm şirəsi bağırsağa necə çatır?",
+      "scheduled_local_time": "2027-01-02T09:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-02T03:59:56.801Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel27_diafragma.mp4",
+      "blob_sha": "8ef63bf0cc11d34c670f20f12c37e0dac2cb1cdb",
+      "platform": "instagram",
+      "title": "Nəfəs alanda diafraqma necə hərəkət edir?",
+      "scheduled_local_time": "2027-01-02T12:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-02T03:59:56.801Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel29_agciyer_arteriyasi.mp4",
+      "blob_sha": "5a5ac8e4d5564e35253fb997e89e34bbc045ec0f",
+      "platform": "instagram",
+      "title": "Ağciyər arteriyası hansı qanı daşıyır?",
+      "scheduled_local_time": "2027-01-02T15:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-02T03:59:56.801Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel31_koronar_arteriyalar.mp4",
+      "blob_sha": "7f63622c1151af0478073c7b79454093d74f8bbb",
+      "platform": "instagram",
+      "title": "Koronar arteriyalar ürəyi necə qanla təmin edir?",
+      "scheduled_local_time": "2027-01-02T18:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-02T03:59:56.801Z"
+    },
+    {
+      "path": "dersim-edu-videos/reel32_urek_qapaqlari.mp4",
+      "blob_sha": "b2adbac76d9f3430edf39523b9346f60093cbb36",
+      "platform": "instagram",
+      "title": "Ürək qapaqları qanın geri axmasının qarşısını necə alır?",
+      "scheduled_local_time": "2027-01-02T21:30:00+04:00",
+      "timezone": "Asia/Baku",
+      "status": "reserved",
+      "reserved_at": "2027-01-02T03:59:56.801Z"
     }
   ]
 }
